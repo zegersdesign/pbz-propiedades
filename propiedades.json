@@ -1,12 +1,12 @@
 [
-  { "titulo": "Departamento remodelado", "ubicacion": "Vespucio, Las Condes", "precio": "UF 6.000", "tipo": "departamento", "sector": "las condes", "operacion": "venta", "dorm": 2, "banos": 2, "m2": 74, "img": "departamento.svg" },
-  { "titulo": "Departamento con vista", "ubicacion": "Av. El Rodeo, La Dehesa", "precio": "$1.200.000/mes", "tipo": "departamento", "sector": "las condes", "operacion": "arriendo", "dorm": 4, "banos": 3, "m2": 171, "img": "departamento.svg" },
-  { "titulo": "Departamento con vista al mar", "ubicacion": "Reñaca, Viña del Mar", "precio": "UF 9.800", "tipo": "departamento", "sector": "vina del mar", "operacion": "venta", "dorm": 3, "banos": 2, "m2": 110, "img": "departamento.svg" },
-  { "titulo": "Casa con piscina", "ubicacion": "El Huinganal, Lo Barnechea", "precio": "UF 21.500", "tipo": "casa", "sector": "lo barnechea", "operacion": "venta", "dorm": 6, "banos": 5, "m2": 300, "img": "casa.svg" },
-  { "titulo": "Casa de dos pisos", "ubicacion": "Lausana, Lo Barnechea", "precio": "UF 14.300", "tipo": "casa", "sector": "lo barnechea", "operacion": "venta", "dorm": 5, "banos": 4, "m2": 150, "img": "casa.svg" },
-  { "titulo": "Casa frente a la cancha", "ubicacion": "Sector F, Las Brisas", "precio": "$250.000/día", "tipo": "casa", "sector": "las brisas", "operacion": "temporal", "dorm": 6, "banos": 5, "m2": 220, "img": "casa.svg" },
-  { "titulo": "Sitio esquina", "ubicacion": "Villarrica, Pucón", "precio": "UF 1.800", "tipo": "sitio", "sector": "pucon", "operacion": "venta", "dorm": 0, "banos": 0, "m2": 900, "img": "sitio.svg" },
-  { "titulo": "Parcela con vista al volcán", "ubicacion": "Pucón", "precio": "UF 3.900", "tipo": "parcela", "sector": "pucon", "operacion": "venta", "dorm": 3, "banos": 2, "m2": 5000, "img": "parcela.svg" },
-  { "titulo": "Parcela junto al lago", "ubicacion": "Puerto Varas", "precio": "UF 5.200", "tipo": "parcela", "sector": "puerto varas", "operacion": "venta", "dorm": 4, "banos": 3, "m2": 10000, "img": "parcela.svg" },
-  { "titulo": "Parcela de agrado", "ubicacion": "Camino a Chicureo, Colina", "precio": "UF 4.500", "tipo": "parcela", "sector": "colina", "operacion": "venta", "dorm": 3, "banos": 2, "m2": 5000, "img": "parcela.svg" }
+  { "titulo": "Departamento remodelado", "ubicacion": "Vespucio, Las Condes", "precio": "UF 6.000", "tipo": "departamento", "sector": "Las Condes", "operacion": "venta", "dorm": 2, "banos": 2, "m2": 74, "img": "departamento.svg" },
+  { "titulo": "Departamento con vista", "ubicacion": "Av. El Rodeo, La Dehesa", "precio": "$1.200.000/mes", "tipo": "departamento", "sector": "Lo Barnechea", "operacion": "arriendo", "dorm": 4, "banos": 3, "m2": 171, "img": "departamento.svg" },
+  { "titulo": "Departamento con vista al mar", "ubicacion": "Reñaca, Viña del Mar", "precio": "UF 9.800", "tipo": "departamento", "sector": "Viña del Mar", "operacion": "venta", "dorm": 3, "banos": 2, "m2": 110, "img": "departamento.svg" },
+  { "titulo": "Casa con piscina", "ubicacion": "El Huinganal, Lo Barnechea", "precio": "UF 21.500", "tipo": "casa", "sector": "Lo Barnechea", "operacion": "venta", "dorm": 6, "banos": 5, "m2": 300, "img": "casa.svg" },
+  { "titulo": "Casa de dos pisos", "ubicacion": "Lausana, Lo Barnechea", "precio": "UF 14.300", "tipo": "casa", "sector": "Lo Barnechea", "operacion": "venta", "dorm": 5, "banos": 4, "m2": 150, "img": "casa.svg" },
+  { "titulo": "Casa frente a la cancha", "ubicacion": "Sector F, Las Brisas", "precio": "$250.000/día", "tipo": "casa", "sector": "Las Brisas de Santo Domingo", "operacion": "temporal", "dorm": 6, "banos": 5, "m2": 220, "img": "casa.svg" },
+  { "titulo": "Sitio esquina", "ubicacion": "Villarrica, Pucón", "precio": "UF 1.800", "tipo": "sitio", "sector": "Pucón", "operacion": "venta", "dorm": 0, "banos": 0, "m2": 900, "img": "sitio.svg" },
+  { "titulo": "Parcela con vista al volcán", "ubicacion": "Pucón", "precio": "UF 3.900", "tipo": "parcela", "sector": "Pucón", "operacion": "venta", "dorm": 3, "banos": 2, "m2": 5000, "img": "parcela.svg" },
+  { "titulo": "Parcela junto al lago", "ubicacion": "Puerto Varas", "precio": "UF 5.200", "tipo": "parcela", "sector": "Puerto Varas", "operacion": "venta", "dorm": 4, "banos": 3, "m2": 10000, "img": "parcela.svg" },
+  { "titulo": "Parcela de agrado", "ubicacion": "Camino a Chicureo, Colina", "precio": "UF 4.500", "tipo": "parcela", "sector": "Colina", "operacion": "venta", "dorm": 3, "banos": 2, "m2": 5000, "img": "parcela.svg" }
 ]

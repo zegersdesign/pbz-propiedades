@@ -152,13 +152,6 @@
             <label for="sector">Comuna o sector</label>
             <select id="sector">
               <option value="">Todas</option>
-              <option value="las condes">Las Condes</option>
-              <option value="lo barnechea">Lo Barnechea</option>
-              <option value="las brisas">Las Brisas de Santo Domingo</option>
-              <option value="vina del mar">Viña del Mar</option>
-              <option value="pucon">Pucón</option>
-              <option value="puerto varas">Puerto Varas</option>
-              <option value="colina">Colina</option>
             </select>
           </div>
           <div>
@@ -273,6 +266,16 @@
   const esc = valor => String(valor ?? "").replace(/[&<>"']/g, c =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
+  // Las comunas del buscador salen de las propiedades: una comuna nueva aparece sola.
+  function llenarSectores() {
+    const select = document.getElementById("sector");
+    const sectores = [...new Set(propiedades.map(p => p.sector).filter(Boolean))].sort((a, b) => a.localeCompare(b, "es"));
+    select.insertAdjacentHTML("beforeend", sectores.map(s => `<option value="${esc(s)}">${esc(s)}</option>`).join(""));
+  }
+
+  // "casa.svg" busca en img/; una ruta completa (lo que guarda el panel) se usa tal cual.
+  const rutaImagen = img => String(img || "").includes("/") ? encodeURI(img) : "img/" + encodeURIComponent(img || "");
+
   function filtrar() {
     const tipo = document.getElementById("tipo").value;
     const sector = document.getElementById("sector").value;
@@ -292,7 +295,7 @@
     document.getElementById("vacio").style.display = resultados.length ? "none" : "block";
     lista.innerHTML = resultados.map(p => `
       <article class="prop">
-        <div class="ph" style="background:url('img/${encodeURIComponent(p.img)}') center/cover"><span class="tag">${esc(p.operacion)}</span></div>
+        <div class="ph" style="background:url('${rutaImagen(p.img)}') center/cover"><span class="tag">${esc(p.operacion)}</span></div>
         <div class="body">
           <div class="price">${esc(p.precio)}</div>
           <div class="loc">${esc(p.titulo)} · ${esc(p.ubicacion)}</div>
@@ -315,7 +318,7 @@
 
   fetch("propiedades.json", { cache: "no-store" })
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(datos => { propiedades = datos; render(); })
+    .then(datos => { propiedades = datos; llenarSectores(); render(); })
     .catch(() => {
       const vacio = document.getElementById("vacio");
       vacio.textContent = "No pudimos cargar las propiedades. Intenta recargar la página.";

@@ -1,0 +1,61 @@
+# Configuración del panel Pages CMS (https://app.pagescms.org)
+# Edita propiedades.json con formularios y sube fotos a img/.
+
+media:
+  input: img
+  output: /pbz-propiedades/img
+
+content:
+  - name: propiedades
+    label: Propiedades
+    type: file
+    path: propiedades.json
+    format: json
+    list: true
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: ubicacion
+        label: Dirección o ubicación
+        type: string
+        required: true
+      - name: precio
+        label: Precio (ej. UF 6.000, $1.200.000/mes, $250.000/día)
+        type: string
+        required: true
+      - name: tipo
+        label: Tipo
+        type: select
+        required: true
+        options:
+          values: [casa, departamento, sitio, parcela]
+      - name: operacion
+        label: Operación
+        type: select
+        required: true
+        options:
+          values: [venta, arriendo, temporal]
+      - name: sector
+        label: Comuna o sector (aparece así en el buscador)
+        type: string
+        required: true
+      - name: dorm
+        label: Dormitorios (0 si es sitio)
+        type: number
+        options:
+          min: 0
+      - name: banos
+        label: Baños (0 si es sitio)
+        type: number
+        options:
+          min: 0
+      - name: m2
+        label: Metros cuadrados
+        type: number
+        options:
+          min: 0
+      - name: img
+        label: Foto
+        type: image
